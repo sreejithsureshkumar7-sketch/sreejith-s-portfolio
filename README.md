@@ -1,7 +1,8 @@
 # Sreejith S — Portfolio
 
-Portfolio of Sreejith S — Web Developer & UI/UX Designer from Chennai.
-HTML, CSS, JavaScript, Figma, responsive design, freelance web work.
+Portfolio of Sreejith S — Web & App Developer from Chennai, Founder of CodeQor.
+3D scroll animation portfolio: layered hero, 3D-tilt project cards, About, Skills and Contact.
+HTML, CSS, JavaScript, UI/UX design, responsive design.
 
 ## Live site
 
@@ -9,12 +10,15 @@ HTML, CSS, JavaScript, Figma, responsive design, freelance web work.
 
 ## Projects
 
-- CodeQor — own brand for building websites
+- Madha Attendance — attendance management system for Madha Arts and Science College
+- CodeQor EventLive — live event photo/video upload platform
+- Population City — city builder game (Godot)
+- Zombie City Survival — zombie survival game (Godot)
+- Turbo World Adventure — mission car game (Godot)
+- CodeQor — own brand for building websites and apps
 - LegalEase — AI-powered legal document generator
-- Madha Attendance — attendance app for Madha Arts and Science College
 - REVERSEMARKET — Needs-First Smart Marketplace
 - EventMediaHub — event media hub web app
-- Portfolio Website
 
 ## Contact
 
